@@ -33,6 +33,14 @@ header {
     background-color: #0f172a;
     padding: 20px 40px;
     border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 header h1 {
@@ -43,17 +51,17 @@ nav ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
-}
-
-nav ul li {
-    display: inline-block;
-    margin-right: 20px;
+    display: flex;
+    gap: 20px;
 }
 
 main {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 40px auto;
     padding: 0 20px;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr;
 }
 
 main ul {
@@ -127,4 +135,16 @@ footer {
 
 address {
     font-style: normal;
+}
+
+@media (min-width: 768px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 992px) {
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }

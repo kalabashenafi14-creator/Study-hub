@@ -21,12 +21,24 @@ a {
     text-decoration: none;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
 section {
     background-color: #1e293b;
     border: 1px solid #334155;
     border-radius: 12px;
     padding: 30px;
     margin-bottom: 30px;
+    transition: border-color 0.3s ease;
+}
+
+section:hover {
+    border-color: #38bdf8;
 }
 
 header {
@@ -84,12 +96,6 @@ th, td {
 th {
     background-color: #0f172a;
     color: #38bdf8;
-}
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 input, textarea {

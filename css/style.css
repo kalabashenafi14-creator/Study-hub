@@ -35,7 +35,7 @@ h2 {
 }
 
 a {
-    color: #38bdf8;
+    color: var(--brand-blue);
     text-decoration: none;
 }
 
@@ -50,8 +50,8 @@ img {
 }
 
 section {
-    background-color: #1e293b;
-    border: 1px solid #334155;
+    background-color: var(--background-card);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 30px;
     margin-bottom: 30px;
@@ -59,13 +59,13 @@ section {
 }
 
 section:hover {
-    border-color: #38bdf8;
+    border-color: var(--brand-blue);
 }
 
 header {
-    background-color: #0f172a;
+    background-color: var(--background-header);
     padding: 20px 40px;
-    border-bottom: 1px solid #334155;
+    border-bottom: 1px solid var(--border-color);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -111,21 +111,21 @@ table {
 th, td {
     padding: 12px;
     text-align: left;
-    border-bottom: 1px solid #334155;
+    border-bottom: 1px solid var(--border-color);
 }
 
 th {
-    background-color: #0f172a;
-    color: #38bdf8;
+    background-color: var(--background-header);
+    color: var(--brand-blue);
 }
 
 input, textarea {
     width: 100%;
     max-width: 400px;
     padding: 12px;
-    background-color: #0f172a;
-    border: 1px solid #334155;
-    color: #ffffff;
+    background-color: var(--background-header);
+    border: 1px solid var(--border-color);
+    color: var(--text-heading);
     border-radius: 6px;
     margin-top: 5px;
     margin-bottom: 20px;
@@ -135,12 +135,12 @@ input, textarea {
 
 input:focus, textarea:focus {
     outline: none;
-    border-color: #38bdf8;
+    border-color: var(--brand-blue);
 }
 
 button {
-    background-color: #2563eb;
-    color: white;
+    background-color: var(--brand-hover);
+    color: var(--text-heading);
     padding: 12px 24px;
     border: none;
     border-radius: 6px;
@@ -151,17 +151,17 @@ button {
 }
 
 button:hover {
-    background-color: #1d4ed8;
+    background-color: var(--brand-blue);
     transform: translateY(-2px);
 }
 
 footer {
-    background-color: #0f172a;
-    border-top: 1px solid #334155;
+    background-color: var(--background-header);
+    border-top: 1px solid var(--border-color);
     text-align: center;
     padding: 30px;
     margin-top: 40px;
-    color: #94a3b8;
+    color: var(--text-muted);
 }
 
 address {

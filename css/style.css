@@ -88,6 +88,15 @@ nav ul {
     gap: 20px;
 }
 
+nav a:hover {
+    color: var(--text-heading);
+    text-decoration: underline;
+}
+
+nav a:focus {
+    outline: 3px solid var(--brand-blue);
+}
+
 main {
     max-width: 1000px;
     margin: 40px auto;

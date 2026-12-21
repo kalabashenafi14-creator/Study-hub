@@ -204,3 +204,7 @@ address {
 .badge {
     animation: pulse 2s infinite;
 }
+
+button:focus {
+    outline: 3px solid var(--brand-blue);
+}
